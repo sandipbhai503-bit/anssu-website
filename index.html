@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Anssu.com</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            background: linear-gradient(135deg,#000428,#004e92);
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            font-family:Arial, sans-serif;
+            color:white;
+            text-align:center;
+            overflow:hidden;
+        }
+
+        h1{
+            font-size:40px;
+            animation: glow 2s infinite alternate;
+        }
+
+        p{
+            font-size:18px;
+            margin-top:10px;
+            opacity:0.8;
+        }
+
+        @keyframes glow{
+            from{
+                text-shadow:0 0 10px #00f,0 0 20px #00f;
+            }
+            to{
+                text-shadow:0 0 20px #00ffff,0 0 40px #00ffff;
+            }
+        }
+
+        .btn{
+            margin-top:20px;
+            padding:10px 20px;
+            background:#00ffff;
+            color:black;
+            border:none;
+            border-radius:20px;
+            font-size:16px;
+        }
+    </style>
+</head>
+<body>
+
+    <div>
+        <h1>Welcome to Anssu.com 🚀</h1>
+        <p>Professional Video Editing Website</p>
+        <button class="btn">Contact Me</button>
+    </div>
+
+</body>
+</html>
